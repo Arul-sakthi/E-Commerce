@@ -1,0 +1,26 @@
+.login{
+    color: rgb(0, 255, 255);
+}
+.login:hover{
+    color: blue;
+}
+.productList{
+  
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    padding: 20px;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    background-color: #f6efef;
+    overflow: scroll;
+}
+.productCard{
+    flex-grow: 1;
+   
+    
+}
+.img:hover{
+    transform: 10px;
+}
